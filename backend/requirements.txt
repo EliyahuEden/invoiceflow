@@ -7,7 +7,7 @@ python-multipart==0.0.34
 sse-starlette==3.7.0
 httpx==0.28.1
 # --- persistence ---
-sqlalchemy==2.0.36
+sqlalchemy==2.1.9
 alembic==1.14.0
 psycopg[binary,pool]==3.2.3
 pgvector==0.3.6
