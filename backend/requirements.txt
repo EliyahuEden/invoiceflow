@@ -31,7 +31,7 @@ langgraph-checkpoint-postgres==3.2.1
 anthropic>=0.42
 openai==1.58.1
 fastembed==0.9.1
-numpy==2.2.1
+numpy==2.5.5
 # --- observability ---
 structlog==24.4.0
 # --- tests ---
